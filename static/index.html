@@ -1,0 +1,37 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chat Summarizer</title>
+  <link rel="stylesheet" href="/static/index.css">
+</head>
+<body>
+  <div class="app">
+
+    <main>
+      <h1 id="greeting">Hello</h1>
+      <p class="intro">Paste a chat and get a short summary.</p>
+
+      <div class="composer">
+        <textarea id="dialogue" rows="6" maxlength="20000"
+          placeholder="Paste your chat here..." aria-label="Chat to summarize"></textarea>
+        <div class="composer-bar">
+          <button id="example-btn" class="ghost">Try an example</button>
+          <button id="summarize-btn">Summarize</button>
+        </div>
+      </div>
+
+      <p id="status" role="status"></p>
+
+      <section id="result" hidden>
+        <h3>Summary</h3>
+        <p id="summary"></p>
+        <button id="copy-btn" class="ghost">Copy summary</button>
+      </section>
+    </main>
+  </div>
+  <script src="/static/script.js"></script>
+</body>
+</html>
